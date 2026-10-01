@@ -1,0 +1,1 @@
+# Q-CARE-Hybrid-Quantum-CNN-for-Pneumonia-Detection-
