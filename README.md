@@ -138,21 +138,6 @@ You can also run the complete end-to-end notebook directly on Kaggle:
 
 ---
 
-## Citation
-
-If you use this code or find our work helpful in your research, please cite:
-
-```bibtex
-@article{bhadani2026qcare,
-  title={Quantum Convolutional Neural Network With Adaptive Encoding and Quantum Attention for Reliable Pneumonia Detection},
-  author={Bhadani, Bineet and Pati, Ashis Kumar},
-  journal={Discover Computing},
-  year={2026}
-}
-```
-
----
-
 ## Authors & Contact
 - **Bineet Bhadani** — Centre for Data Science, ITER, Siksha 'O' Anusandhan (Deemed to be University), Bhubaneswar, Odisha, India
 - **Ashis Kumar Pati** (Corresponding Author) — Centre for Data Science, ITER, Siksha 'O' Anusandhan (Deemed to be University), Bhubaneswar, Odisha, India (`ashispati@soa.ac.in`, `ashisinmath@gmail.com`)
